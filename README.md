@@ -58,6 +58,14 @@ curl -s http://127.0.0.1:3030/api/a2ui/call \
   -d '{"function":"internal.audit_only","caller":"renderer","userActivated":true}'
 ```
 
+## ☕ Support
+
+If you find this project useful, consider supporting my work on **Ko-fi**:
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/abraaolucas)
+
+---
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
